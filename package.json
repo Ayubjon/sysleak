@@ -1,0 +1,26 @@
+{
+  "name": "sysleak",
+  "version": "1.0.0",
+  "description": "Scan LLM conversation logs for accidental system prompt leakage",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "sysleak": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "llm",
+    "ai",
+    "security",
+    "system-prompt",
+    "leak-detection",
+    "chatbot",
+    "conversation-audit"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
